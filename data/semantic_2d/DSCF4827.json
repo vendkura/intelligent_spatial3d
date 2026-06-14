@@ -1,0 +1,39 @@
+{
+  "image_name": "DSCF4827.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "chair",
+      "confidence": 0.5934,
+      "bbox": [
+        511.4,
+        0.0,
+        862.8,
+        236.2
+      ],
+      "centroid_2d": [
+        687.1,
+        118.1
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "plant",
+      "confidence": 0.6494,
+      "bbox": [
+        1155.0,
+        524.0,
+        1600.0,
+        1060.9
+      ],
+      "centroid_2d": [
+        1377.5,
+        792.5
+      ],
+      "mask_rle": null
+    }
+  ]
+}

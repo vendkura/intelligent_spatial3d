@@ -1,0 +1,23 @@
+{
+  "image_name": "DSCF4832.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "sofa",
+      "confidence": 0.7532,
+      "bbox": [
+        0.0,
+        2.7,
+        793.3,
+        988.0
+      ],
+      "centroid_2d": [
+        396.6,
+        495.3
+      ],
+      "mask_rle": null
+    }
+  ]
+}

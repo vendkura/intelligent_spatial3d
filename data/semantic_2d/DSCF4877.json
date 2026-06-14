@@ -1,0 +1,23 @@
+{
+  "image_name": "DSCF4877.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "monitor",
+      "confidence": 0.5304,
+      "bbox": [
+        1179.2,
+        667.5,
+        1599.7,
+        1064.2
+      ],
+      "centroid_2d": [
+        1389.5,
+        865.8
+      ],
+      "mask_rle": null
+    }
+  ]
+}

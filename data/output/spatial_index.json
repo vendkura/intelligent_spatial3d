@@ -1,0 +1,1164 @@
+{
+  "scene_id": "poses",
+  "scene_bounds": {
+    "min": [
+      -7.097,
+      -18.967,
+      -11.266
+    ],
+    "max": [
+      3.146,
+      2.642,
+      15.087
+    ]
+  },
+  "coordinate_system": "opengl_y_up",
+  "objects": [
+    {
+      "id": "obj_001",
+      "label": "chair",
+      "category": "furniture",
+      "position_3d": [
+        -1.5195,
+        2.3936,
+        -3.5934
+      ],
+      "confidence": 0.8472,
+      "num_views": 5,
+      "source_detections": [
+        {
+          "image": "DSCF4667.JPG",
+          "detection_id": "det_000"
+        },
+        {
+          "image": "DSCF4669.JPG",
+          "detection_id": "det_000"
+        },
+        {
+          "image": "DSCF4670.JPG",
+          "detection_id": "det_000"
+        },
+        {
+          "image": "DSCF4671.JPG",
+          "detection_id": "det_000"
+        },
+        {
+          "image": "DSCF4672.JPG",
+          "detection_id": "det_000"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_002",
+      "label": "chair",
+      "category": "furniture",
+      "position_3d": [
+        -0.3045,
+        -2.8486,
+        5.0955
+      ],
+      "confidence": 0.8482,
+      "num_views": 5,
+      "source_detections": [
+        {
+          "image": "DSCF4678.JPG",
+          "detection_id": "det_000"
+        },
+        {
+          "image": "DSCF4679.JPG",
+          "detection_id": "det_000"
+        },
+        {
+          "image": "DSCF4680.JPG",
+          "detection_id": "det_000"
+        },
+        {
+          "image": "DSCF4681.JPG",
+          "detection_id": "det_000"
+        },
+        {
+          "image": "DSCF4682.JPG",
+          "detection_id": "det_000"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_003",
+      "label": "sofa",
+      "category": "furniture",
+      "position_3d": [
+        -0.6371,
+        1.9701,
+        -4.6317
+      ],
+      "confidence": 0.7027,
+      "num_views": 2,
+      "source_detections": [
+        {
+          "image": "DSCF4672.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4674.JPG",
+          "detection_id": "det_002"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_004",
+      "label": "sofa",
+      "category": "furniture",
+      "position_3d": [
+        -4.4692,
+        2.392,
+        -11.2656
+      ],
+      "confidence": 0.7939,
+      "num_views": 2,
+      "source_detections": [
+        {
+          "image": "DSCF4682.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4683.JPG",
+          "detection_id": "det_001"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_005",
+      "label": "sofa",
+      "category": "furniture",
+      "position_3d": [
+        2.174,
+        1.918,
+        -6.2614
+      ],
+      "confidence": 0.6075,
+      "num_views": 2,
+      "source_detections": [
+        {
+          "image": "DSCF4712.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4713.JPG",
+          "detection_id": "det_001"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_006",
+      "label": "sofa",
+      "category": "furniture",
+      "position_3d": [
+        -0.8436,
+        -2.2036,
+        4.1457
+      ],
+      "confidence": 0.8314,
+      "num_views": 2,
+      "source_detections": [
+        {
+          "image": "DSCF4716.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4717.JPG",
+          "detection_id": "det_003"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_007",
+      "label": "sofa",
+      "category": "furniture",
+      "position_3d": [
+        -4.7391,
+        -9.5253,
+        8.111
+      ],
+      "confidence": 0.7983,
+      "num_views": 2,
+      "source_detections": [
+        {
+          "image": "DSCF4719.JPG",
+          "detection_id": "det_004"
+        },
+        {
+          "image": "DSCF4720.JPG",
+          "detection_id": "det_002"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_008",
+      "label": "sofa",
+      "category": "furniture",
+      "position_3d": [
+        -0.3001,
+        -3.2602,
+        4.7146
+      ],
+      "confidence": 0.5557,
+      "num_views": 2,
+      "source_detections": [
+        {
+          "image": "DSCF4723.JPG",
+          "detection_id": "det_006"
+        },
+        {
+          "image": "DSCF4724.JPG",
+          "detection_id": "det_002"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_009",
+      "label": "sofa",
+      "category": "furniture",
+      "position_3d": [
+        -7.0967,
+        -17.6602,
+        13.9883
+      ],
+      "confidence": 0.7552,
+      "num_views": 2,
+      "source_detections": [
+        {
+          "image": "DSCF4735.JPG",
+          "detection_id": "det_002"
+        },
+        {
+          "image": "DSCF4738.JPG",
+          "detection_id": "det_003"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_010",
+      "label": "sofa",
+      "category": "furniture",
+      "position_3d": [
+        -6.3244,
+        -18.9669,
+        15.0866
+      ],
+      "confidence": 0.7863,
+      "num_views": 2,
+      "source_detections": [
+        {
+          "image": "DSCF4740.JPG",
+          "detection_id": "det_003"
+        },
+        {
+          "image": "DSCF4742.JPG",
+          "detection_id": "det_002"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_011",
+      "label": "sofa",
+      "category": "furniture",
+      "position_3d": [
+        -3.1638,
+        -3.3991,
+        4.4774
+      ],
+      "confidence": 0.7163,
+      "num_views": 13,
+      "source_detections": [
+        {
+          "image": "DSCF4789.JPG",
+          "detection_id": "det_000"
+        },
+        {
+          "image": "DSCF4790.JPG",
+          "detection_id": "det_000"
+        },
+        {
+          "image": "DSCF4791.JPG",
+          "detection_id": "det_000"
+        },
+        {
+          "image": "DSCF4794.JPG",
+          "detection_id": "det_002"
+        },
+        {
+          "image": "DSCF4804.JPG",
+          "detection_id": "det_000"
+        },
+        {
+          "image": "DSCF4804.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4805.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4806.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4807.JPG",
+          "detection_id": "det_002"
+        },
+        {
+          "image": "DSCF4808.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4809.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4810.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4811.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4812.JPG",
+          "detection_id": "det_001"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_012",
+      "label": "floor",
+      "category": "architectural",
+      "position_3d": [
+        2.5302,
+        -3.287,
+        2.4716
+      ],
+      "confidence": 0.5337,
+      "num_views": 2,
+      "source_detections": [
+        {
+          "image": "DSCF4686.JPG",
+          "detection_id": "det_002"
+        },
+        {
+          "image": "DSCF4884.JPG",
+          "detection_id": "det_001"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_013",
+      "label": "floor",
+      "category": "architectural",
+      "position_3d": [
+        1.4462,
+        -1.7761,
+        2.1751
+      ],
+      "confidence": 0.5727,
+      "num_views": 4,
+      "source_detections": [
+        {
+          "image": "DSCF4871.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4872.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4883.JPG",
+          "detection_id": "det_002"
+        },
+        {
+          "image": "DSCF4885.JPG",
+          "detection_id": "det_000"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_014",
+      "label": "floor",
+      "category": "architectural",
+      "position_3d": [
+        1.4934,
+        1.8835,
+        -3.002
+      ],
+      "confidence": 0.584,
+      "num_views": 2,
+      "source_detections": [
+        {
+          "image": "DSCF4887.JPG",
+          "detection_id": "det_000"
+        },
+        {
+          "image": "DSCF4904.JPG",
+          "detection_id": "det_000"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_015",
+      "label": "plant",
+      "category": "decor",
+      "position_3d": [
+        -0.0269,
+        2.6415,
+        -6.5456
+      ],
+      "confidence": 0.6361,
+      "num_views": 2,
+      "source_detections": [
+        {
+          "image": "DSCF4692.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4700.JPG",
+          "detection_id": "det_004"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_016",
+      "label": "plant",
+      "category": "decor",
+      "position_3d": [
+        3.146,
+        -2.1866,
+        1.5126
+      ],
+      "confidence": 0.5464,
+      "num_views": 4,
+      "source_detections": [
+        {
+          "image": "DSCF4715.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4722.JPG",
+          "detection_id": "det_004"
+        },
+        {
+          "image": "DSCF4728.JPG",
+          "detection_id": "det_002"
+        },
+        {
+          "image": "DSCF4742.JPG",
+          "detection_id": "det_001"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_017",
+      "label": "plant",
+      "category": "decor",
+      "position_3d": [
+        2.0515,
+        -1.6728,
+        1.9469
+      ],
+      "confidence": 0.6474,
+      "num_views": 2,
+      "source_detections": [
+        {
+          "image": "DSCF4723.JPG",
+          "detection_id": "det_005"
+        },
+        {
+          "image": "DSCF4724.JPG",
+          "detection_id": "det_001"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_018",
+      "label": "lamp",
+      "category": "equipment",
+      "position_3d": [
+        -0.1436,
+        2.4322,
+        -5.2947
+      ],
+      "confidence": 0.6595,
+      "num_views": 12,
+      "source_detections": [
+        {
+          "image": "DSCF4697.JPG",
+          "detection_id": "det_002"
+        },
+        {
+          "image": "DSCF4698.JPG",
+          "detection_id": "det_000"
+        },
+        {
+          "image": "DSCF4699.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4700.JPG",
+          "detection_id": "det_002"
+        },
+        {
+          "image": "DSCF4701.JPG",
+          "detection_id": "det_002"
+        },
+        {
+          "image": "DSCF4717.JPG",
+          "detection_id": "det_002"
+        },
+        {
+          "image": "DSCF4718.JPG",
+          "detection_id": "det_002"
+        },
+        {
+          "image": "DSCF4719.JPG",
+          "detection_id": "det_003"
+        },
+        {
+          "image": "DSCF4720.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4721.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4722.JPG",
+          "detection_id": "det_002"
+        },
+        {
+          "image": "DSCF4723.JPG",
+          "detection_id": "det_003"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_019",
+      "label": "lamp",
+      "category": "equipment",
+      "position_3d": [
+        0.9257,
+        2.4534,
+        -5.1392
+      ],
+      "confidence": 0.6057,
+      "num_views": 3,
+      "source_detections": [
+        {
+          "image": "DSCF4738.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4740.JPG",
+          "detection_id": "det_002"
+        },
+        {
+          "image": "DSCF4741.JPG",
+          "detection_id": "det_001"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_020",
+      "label": "lamp",
+      "category": "equipment",
+      "position_3d": [
+        2.5159,
+        1.7979,
+        -3.7795
+      ],
+      "confidence": 0.5955,
+      "num_views": 3,
+      "source_detections": [
+        {
+          "image": "DSCF4793.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4794.JPG",
+          "detection_id": "det_000"
+        },
+        {
+          "image": "DSCF4795.JPG",
+          "detection_id": "det_000"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_021",
+      "label": "lamp",
+      "category": "equipment",
+      "position_3d": [
+        -1.8166,
+        -2.2838,
+        3.8872
+      ],
+      "confidence": 0.582,
+      "num_views": 2,
+      "source_detections": [
+        {
+          "image": "DSCF4959.JPG",
+          "detection_id": "det_000"
+        },
+        {
+          "image": "DSCF4960.JPG",
+          "detection_id": "det_000"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_022",
+      "label": "lamp",
+      "category": "equipment",
+      "position_3d": [
+        -3.879,
+        -3.7048,
+        4.5817
+      ],
+      "confidence": 0.5312,
+      "num_views": 2,
+      "source_detections": [
+        {
+          "image": "DSCF4969.JPG",
+          "detection_id": "det_000"
+        },
+        {
+          "image": "DSCF4970.JPG",
+          "detection_id": "det_000"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_023",
+      "label": "shelf",
+      "category": "furniture",
+      "position_3d": [
+        1.8263,
+        -1.3651,
+        1.7962
+      ],
+      "confidence": 0.5478,
+      "num_views": 10,
+      "source_detections": [
+        {
+          "image": "DSCF4701.JPG",
+          "detection_id": "det_003"
+        },
+        {
+          "image": "DSCF4703.JPG",
+          "detection_id": "det_002"
+        },
+        {
+          "image": "DSCF4704.JPG",
+          "detection_id": "det_000"
+        },
+        {
+          "image": "DSCF4706.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4722.JPG",
+          "detection_id": "det_003"
+        },
+        {
+          "image": "DSCF4723.JPG",
+          "detection_id": "det_004"
+        },
+        {
+          "image": "DSCF4728.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4768.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4776.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4778.JPG",
+          "detection_id": "det_000"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_024",
+      "label": "shelf",
+      "category": "furniture",
+      "position_3d": [
+        1.3346,
+        1.5131,
+        -3.2248
+      ],
+      "confidence": 0.5414,
+      "num_views": 3,
+      "source_detections": [
+        {
+          "image": "DSCF4780.JPG",
+          "detection_id": "det_000"
+        },
+        {
+          "image": "DSCF4879.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4883.JPG",
+          "detection_id": "det_001"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_025",
+      "label": "cabinet",
+      "category": "furniture",
+      "position_3d": [
+        1.2383,
+        -1.7326,
+        2.3222
+      ],
+      "confidence": 0.5735,
+      "num_views": 5,
+      "source_detections": [
+        {
+          "image": "DSCF4763.JPG",
+          "detection_id": "det_002"
+        },
+        {
+          "image": "DSCF4764.JPG",
+          "detection_id": "det_002"
+        },
+        {
+          "image": "DSCF4768.JPG",
+          "detection_id": "det_003"
+        },
+        {
+          "image": "DSCF4807.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4813.JPG",
+          "detection_id": "det_001"
+        }
+      ],
+      "estimated_size": null
+    },
+    {
+      "id": "obj_026",
+      "label": "cabinet",
+      "category": "furniture",
+      "position_3d": [
+        1.4687,
+        1.5955,
+        -3.2747
+      ],
+      "confidence": 0.6066,
+      "num_views": 3,
+      "source_detections": [
+        {
+          "image": "DSCF4885.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4894.JPG",
+          "detection_id": "det_001"
+        },
+        {
+          "image": "DSCF4906.JPG",
+          "detection_id": "det_002"
+        }
+      ],
+      "estimated_size": null
+    }
+  ],
+  "spatial_relationships": [
+    {
+      "subject": "obj_001",
+      "relation": "near",
+      "object": "obj_018",
+      "distance_meters": 2.188
+    },
+    {
+      "subject": "obj_001",
+      "relation": "near",
+      "object": "obj_003",
+      "distance_meters": 1.427
+    },
+    {
+      "subject": "obj_001",
+      "relation": "near",
+      "object": "obj_019",
+      "distance_meters": 2.893
+    },
+    {
+      "subject": "obj_002",
+      "relation": "near",
+      "object": "obj_011",
+      "distance_meters": 2.977
+    },
+    {
+      "subject": "obj_002",
+      "relation": "near",
+      "object": "obj_008",
+      "distance_meters": 0.561
+    },
+    {
+      "subject": "obj_002",
+      "relation": "near",
+      "object": "obj_021",
+      "distance_meters": 2.016
+    },
+    {
+      "subject": "obj_002",
+      "relation": "near",
+      "object": "obj_006",
+      "distance_meters": 1.268
+    },
+    {
+      "subject": "obj_003",
+      "relation": "near",
+      "object": "obj_018",
+      "distance_meters": 0.947
+    },
+    {
+      "subject": "obj_003",
+      "relation": "near",
+      "object": "obj_015",
+      "distance_meters": 2.118
+    },
+    {
+      "subject": "obj_003",
+      "relation": "near",
+      "object": "obj_019",
+      "distance_meters": 1.713
+    },
+    {
+      "subject": "obj_003",
+      "relation": "near",
+      "object": "obj_026",
+      "distance_meters": 2.533
+    },
+    {
+      "subject": "obj_003",
+      "relation": "near",
+      "object": "obj_024",
+      "distance_meters": 2.465
+    },
+    {
+      "subject": "obj_003",
+      "relation": "near",
+      "object": "obj_014",
+      "distance_meters": 2.684
+    },
+    {
+      "subject": "obj_005",
+      "relation": "near",
+      "object": "obj_018",
+      "distance_meters": 2.563
+    },
+    {
+      "subject": "obj_005",
+      "relation": "near",
+      "object": "obj_015",
+      "distance_meters": 2.334
+    },
+    {
+      "subject": "obj_005",
+      "relation": "near",
+      "object": "obj_019",
+      "distance_meters": 1.762
+    },
+    {
+      "subject": "obj_005",
+      "relation": "near",
+      "object": "obj_020",
+      "distance_meters": 2.508
+    },
+    {
+      "subject": "obj_006",
+      "relation": "near",
+      "object": "obj_011",
+      "distance_meters": 2.631
+    },
+    {
+      "subject": "obj_006",
+      "relation": "near",
+      "object": "obj_008",
+      "distance_meters": 1.317
+    },
+    {
+      "subject": "obj_006",
+      "relation": "near",
+      "object": "obj_021",
+      "distance_meters": 1.01
+    },
+    {
+      "subject": "obj_006",
+      "relation": "near",
+      "object": "obj_025",
+      "distance_meters": 2.807
+    },
+    {
+      "subject": "obj_008",
+      "relation": "near",
+      "object": "obj_011",
+      "distance_meters": 2.877
+    },
+    {
+      "subject": "obj_008",
+      "relation": "near",
+      "object": "obj_021",
+      "distance_meters": 1.984
+    },
+    {
+      "subject": "obj_009",
+      "relation": "near",
+      "object": "obj_010",
+      "distance_meters": 1.874
+    },
+    {
+      "subject": "obj_011",
+      "relation": "near",
+      "object": "obj_022",
+      "distance_meters": 0.785
+    },
+    {
+      "subject": "obj_011",
+      "relation": "near",
+      "object": "obj_021",
+      "distance_meters": 1.846
+    },
+    {
+      "subject": "obj_012",
+      "relation": "near",
+      "object": "obj_023",
+      "distance_meters": 2.155
+    },
+    {
+      "subject": "obj_012",
+      "relation": "near",
+      "object": "obj_016",
+      "distance_meters": 1.584
+    },
+    {
+      "subject": "obj_012",
+      "relation": "near",
+      "object": "obj_025",
+      "distance_meters": 2.027
+    },
+    {
+      "subject": "obj_012",
+      "relation": "near",
+      "object": "obj_013",
+      "distance_meters": 1.883
+    },
+    {
+      "subject": "obj_012",
+      "relation": "near",
+      "object": "obj_017",
+      "distance_meters": 1.764
+    },
+    {
+      "subject": "obj_013",
+      "relation": "near",
+      "object": "obj_023",
+      "distance_meters": 0.676
+    },
+    {
+      "subject": "obj_013",
+      "relation": "near",
+      "object": "obj_016",
+      "distance_meters": 1.87
+    },
+    {
+      "subject": "obj_013",
+      "relation": "near",
+      "object": "obj_025",
+      "distance_meters": 0.258
+    },
+    {
+      "subject": "obj_013",
+      "relation": "near",
+      "object": "obj_017",
+      "distance_meters": 0.655
+    },
+    {
+      "subject": "obj_014",
+      "relation": "near",
+      "object": "obj_018",
+      "distance_meters": 2.87
+    },
+    {
+      "subject": "obj_014",
+      "relation": "near",
+      "object": "obj_019",
+      "distance_meters": 2.284
+    },
+    {
+      "subject": "obj_014",
+      "relation": "near",
+      "object": "obj_020",
+      "distance_meters": 1.287
+    },
+    {
+      "subject": "obj_014",
+      "relation": "near",
+      "object": "obj_026",
+      "distance_meters": 0.397
+    },
+    {
+      "subject": "obj_014",
+      "relation": "near",
+      "object": "obj_024",
+      "distance_meters": 0.46
+    },
+    {
+      "subject": "obj_015",
+      "relation": "near",
+      "object": "obj_018",
+      "distance_meters": 1.274
+    },
+    {
+      "subject": "obj_015",
+      "relation": "near",
+      "object": "obj_019",
+      "distance_meters": 1.709
+    },
+    {
+      "subject": "obj_016",
+      "relation": "near",
+      "object": "obj_023",
+      "distance_meters": 1.58
+    },
+    {
+      "subject": "obj_016",
+      "relation": "near",
+      "object": "obj_025",
+      "distance_meters": 2.122
+    },
+    {
+      "subject": "obj_016",
+      "relation": "near",
+      "object": "obj_017",
+      "distance_meters": 1.285
+    },
+    {
+      "subject": "obj_017",
+      "relation": "near",
+      "object": "obj_023",
+      "distance_meters": 0.41
+    },
+    {
+      "subject": "obj_017",
+      "relation": "near",
+      "object": "obj_025",
+      "distance_meters": 0.898
+    },
+    {
+      "subject": "obj_018",
+      "relation": "near",
+      "object": "obj_019",
+      "distance_meters": 1.081
+    },
+    {
+      "subject": "obj_018",
+      "relation": "near",
+      "object": "obj_026",
+      "distance_meters": 2.717
+    },
+    {
+      "subject": "obj_018",
+      "relation": "near",
+      "object": "obj_024",
+      "distance_meters": 2.704
+    },
+    {
+      "subject": "obj_019",
+      "relation": "near",
+      "object": "obj_020",
+      "distance_meters": 2.193
+    },
+    {
+      "subject": "obj_019",
+      "relation": "near",
+      "object": "obj_026",
+      "distance_meters": 2.123
+    },
+    {
+      "subject": "obj_019",
+      "relation": "near",
+      "object": "obj_024",
+      "distance_meters": 2.172
+    },
+    {
+      "subject": "obj_020",
+      "relation": "near",
+      "object": "obj_026",
+      "distance_meters": 1.18
+    },
+    {
+      "subject": "obj_020",
+      "relation": "near",
+      "object": "obj_024",
+      "distance_meters": 1.336
+    },
+    {
+      "subject": "obj_021",
+      "relation": "near",
+      "object": "obj_022",
+      "distance_meters": 2.599
+    },
+    {
+      "subject": "obj_023",
+      "relation": "near",
+      "object": "obj_025",
+      "distance_meters": 0.87
+    },
+    {
+      "subject": "obj_024",
+      "relation": "near",
+      "object": "obj_026",
+      "distance_meters": 0.165
+    }
+  ],
+  "statistics": {
+    "total_objects": 26,
+    "total_images_processed": 311,
+    "categories": {
+      "furniture": 15,
+      "architectural": 3,
+      "decor": 3,
+      "equipment": 5
+    }
+  }
+}

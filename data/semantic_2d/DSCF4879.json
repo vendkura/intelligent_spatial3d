@@ -1,0 +1,39 @@
+{
+  "image_name": "DSCF4879.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "chair",
+      "confidence": 0.7796,
+      "bbox": [
+        390.3,
+        581.0,
+        932.5,
+        1066.0
+      ],
+      "centroid_2d": [
+        661.4,
+        823.5
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "shelf",
+      "confidence": 0.5274,
+      "bbox": [
+        1344.3,
+        0.0,
+        1599.7,
+        237.1
+      ],
+      "centroid_2d": [
+        1472.0,
+        118.5
+      ],
+      "mask_rle": null
+    }
+  ]
+}

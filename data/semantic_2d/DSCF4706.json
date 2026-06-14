@@ -1,0 +1,71 @@
+{
+  "image_name": "DSCF4706.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "desk",
+      "confidence": 0.5257,
+      "bbox": [
+        0.0,
+        403.0,
+        205.3,
+        1060.3
+      ],
+      "centroid_2d": [
+        102.6,
+        731.6
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "shelf",
+      "confidence": 0.5049,
+      "bbox": [
+        0.2,
+        0.0,
+        191.2,
+        429.5
+      ],
+      "centroid_2d": [
+        95.7,
+        214.8
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_002",
+      "label": "plant",
+      "confidence": 0.6227,
+      "bbox": [
+        205.0,
+        230.4,
+        608.6,
+        483.7
+      ],
+      "centroid_2d": [
+        406.8,
+        357.1
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_003",
+      "label": "refrigerator",
+      "confidence": 0.669,
+      "bbox": [
+        1548.5,
+        40.6,
+        1600.0,
+        438.5
+      ],
+      "centroid_2d": [
+        1574.3,
+        239.5
+      ],
+      "mask_rle": null
+    }
+  ]
+}

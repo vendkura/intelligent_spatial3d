@@ -1,0 +1,39 @@
+{
+  "image_name": "DSCF4871.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "chair",
+      "confidence": 0.5868,
+      "bbox": [
+        0.0,
+        19.2,
+        591.0,
+        690.7
+      ],
+      "centroid_2d": [
+        295.5,
+        354.9
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "floor",
+      "confidence": 0.5301,
+      "bbox": [
+        0.3,
+        402.8,
+        1600.0,
+        1064.3
+      ],
+      "centroid_2d": [
+        800.2,
+        733.5
+      ],
+      "mask_rle": null
+    }
+  ]
+}

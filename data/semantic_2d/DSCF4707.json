@@ -1,0 +1,39 @@
+{
+  "image_name": "DSCF4707.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "door",
+      "confidence": 0.5411,
+      "bbox": [
+        840.5,
+        0.3,
+        1110.2,
+        459.3
+      ],
+      "centroid_2d": [
+        975.4,
+        229.8
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "plant",
+      "confidence": 0.5195,
+      "bbox": [
+        241.9,
+        128.1,
+        606.8,
+        388.6
+      ],
+      "centroid_2d": [
+        424.3,
+        258.4
+      ],
+      "mask_rle": null
+    }
+  ]
+}

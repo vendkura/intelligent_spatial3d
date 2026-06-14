@@ -1,0 +1,55 @@
+{
+  "image_name": "DSCF4922.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "door",
+      "confidence": 0.5754,
+      "bbox": [
+        1336.2,
+        149.0,
+        1600.0,
+        1012.9
+      ],
+      "centroid_2d": [
+        1468.1,
+        581.0
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "shelf",
+      "confidence": 0.5018,
+      "bbox": [
+        381.5,
+        27.8,
+        609.7,
+        620.6
+      ],
+      "centroid_2d": [
+        495.6,
+        324.2
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_002",
+      "label": "plant",
+      "confidence": 0.6534,
+      "bbox": [
+        377.3,
+        449.7,
+        804.8,
+        1061.6
+      ],
+      "centroid_2d": [
+        591.0,
+        755.6
+      ],
+      "mask_rle": null
+    }
+  ]
+}

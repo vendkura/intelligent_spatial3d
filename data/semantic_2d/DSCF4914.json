@@ -1,0 +1,39 @@
+{
+  "image_name": "DSCF4914.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "sofa",
+      "confidence": 0.7509,
+      "bbox": [
+        0.0,
+        439.3,
+        1072.9,
+        1063.7
+      ],
+      "centroid_2d": [
+        536.5,
+        751.5
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "sofa",
+      "confidence": 0.657,
+      "bbox": [
+        1264.0,
+        408.6,
+        1599.9,
+        1062.1
+      ],
+      "centroid_2d": [
+        1431.9,
+        735.3
+      ],
+      "mask_rle": null
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "image_name": "DSCF4919.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "door",
+      "confidence": 0.5961,
+      "bbox": [
+        989.4,
+        0.0,
+        1327.5,
+        492.2
+      ],
+      "centroid_2d": [
+        1158.4,
+        246.1
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "table",
+      "confidence": 0.5588,
+      "bbox": [
+        1000.1,
+        689.0,
+        1600.0,
+        1064.0
+      ],
+      "centroid_2d": [
+        1300.1,
+        876.5
+      ],
+      "mask_rle": null
+    }
+  ]
+}

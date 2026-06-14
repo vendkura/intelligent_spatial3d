@@ -1,0 +1,23 @@
+{
+  "image_name": "DSCF4938.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "cabinet",
+      "confidence": 0.6268,
+      "bbox": [
+        217.4,
+        0.8,
+        1080.6,
+        1065.8
+      ],
+      "centroid_2d": [
+        649.0,
+        533.3
+      ],
+      "mask_rle": null
+    }
+  ]
+}

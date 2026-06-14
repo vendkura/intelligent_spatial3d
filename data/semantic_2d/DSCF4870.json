@@ -1,0 +1,23 @@
+{
+  "image_name": "DSCF4870.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "floor",
+      "confidence": 0.5043,
+      "bbox": [
+        0.0,
+        307.8,
+        1600.0,
+        1066.0
+      ],
+      "centroid_2d": [
+        800.0,
+        686.9
+      ],
+      "mask_rle": null
+    }
+  ]
+}

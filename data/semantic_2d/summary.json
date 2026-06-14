@@ -1,0 +1,42 @@
+{
+  "images_processed": 311,
+  "total_detections": 581,
+  "category_counts": {
+    "sofa": 156,
+    "chair": 137,
+    "plant": 98,
+    "shelf": 36,
+    "door": 35,
+    "table": 31,
+    "cabinet": 25,
+    "floor": 24,
+    "lamp": 23,
+    "desk": 8,
+    "monitor": 5,
+    "refrigerator": 2,
+    "window": 1
+  },
+  "output_dir": "data\\semantic_2d",
+  "classes_used": [
+    "door",
+    "window",
+    "chair",
+    "table",
+    "desk",
+    "monitor",
+    "lamp",
+    "shelf",
+    "plant",
+    "wall",
+    "floor",
+    "ceiling",
+    "stairs",
+    "cabinet",
+    "sofa",
+    "bed",
+    "sink",
+    "toilet",
+    "refrigerator",
+    "oven"
+  ]
+}

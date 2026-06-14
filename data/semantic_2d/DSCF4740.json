@@ -1,0 +1,71 @@
+{
+  "image_name": "DSCF4740.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "door",
+      "confidence": 0.5015,
+      "bbox": [
+        818.2,
+        0.0,
+        1148.6,
+        472.4
+      ],
+      "centroid_2d": [
+        983.4,
+        236.2
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "table",
+      "confidence": 0.603,
+      "bbox": [
+        805.7,
+        515.7,
+        1272.5,
+        1016.9
+      ],
+      "centroid_2d": [
+        1039.1,
+        766.3
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_002",
+      "label": "lamp",
+      "confidence": 0.6049,
+      "bbox": [
+        1371.2,
+        113.7,
+        1583.8,
+        498.8
+      ],
+      "centroid_2d": [
+        1477.5,
+        306.2
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_003",
+      "label": "sofa",
+      "confidence": 0.8016,
+      "bbox": [
+        970.3,
+        378.7,
+        1600.0,
+        1065.1
+      ],
+      "centroid_2d": [
+        1285.2,
+        721.9
+      ],
+      "mask_rle": null
+    }
+  ]
+}

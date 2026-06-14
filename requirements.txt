@@ -1,0 +1,36 @@
+# === Core ===
+numpy>=1.24
+torch>=2.1
+torchvision>=0.16
+opencv-python>=4.8
+Pillow>=10.0
+scipy>=1.11
+tqdm>=4.66
+python-dotenv>=1.0
+
+# === SfM / Pose Estimation ===
+# COLMAP must be installed as a system package or built from source.
+# Windows: https://github.com/colmap/colmap/releases
+pycolmap>=0.6.0
+# hloc: pip install git+https://github.com/cvg/Hierarchical-Localization.git
+
+# === Gaussian Splatting ===
+gsplat>=1.0.0
+
+# === Semantic Segmentation ===
+# SAM2: pip install git+https://github.com/facebookresearch/sam2.git
+transformers>=4.36
+# GroundingDINO: pip install git+https://github.com/IDEA-Research/GroundingDINO.git
+# Fallback (easier install): pip install ultralytics
+
+# === API ===
+fastapi>=0.104
+uvicorn>=0.24
+pydantic>=2.5
+httpx>=0.25
+anthropic>=0.39
+
+# === Utilities ===
+open3d>=0.18
+plyfile>=1.0
+ffmpeg-python>=0.2

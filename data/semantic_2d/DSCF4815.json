@@ -1,0 +1,39 @@
+{
+  "image_name": "DSCF4815.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "chair",
+      "confidence": 0.8875,
+      "bbox": [
+        688.0,
+        177.6,
+        1038.8,
+        609.3
+      ],
+      "centroid_2d": [
+        863.4,
+        393.4
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "sofa",
+      "confidence": 0.6602,
+      "bbox": [
+        0.0,
+        326.8,
+        581.8,
+        1047.0
+      ],
+      "centroid_2d": [
+        290.9,
+        686.9
+      ],
+      "mask_rle": null
+    }
+  ]
+}

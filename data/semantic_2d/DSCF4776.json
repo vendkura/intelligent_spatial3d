@@ -1,0 +1,39 @@
+{
+  "image_name": "DSCF4776.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "door",
+      "confidence": 0.683,
+      "bbox": [
+        1411.6,
+        43.7,
+        1600.0,
+        823.1
+      ],
+      "centroid_2d": [
+        1505.8,
+        433.4
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "shelf",
+      "confidence": 0.5077,
+      "bbox": [
+        603.2,
+        0.6,
+        829.9,
+        516.5
+      ],
+      "centroid_2d": [
+        716.5,
+        258.5
+      ],
+      "mask_rle": null
+    }
+  ]
+}

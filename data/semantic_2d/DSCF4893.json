@@ -1,0 +1,39 @@
+{
+  "image_name": "DSCF4893.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "shelf",
+      "confidence": 0.618,
+      "bbox": [
+        1253.7,
+        0.7,
+        1600.0,
+        1065.2
+      ],
+      "centroid_2d": [
+        1426.8,
+        533.0
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "plant",
+      "confidence": 0.8988,
+      "bbox": [
+        577.5,
+        315.1,
+        1349.4,
+        1064.8
+      ],
+      "centroid_2d": [
+        963.4,
+        690.0
+      ],
+      "mask_rle": null
+    }
+  ]
+}

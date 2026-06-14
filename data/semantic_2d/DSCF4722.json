@@ -1,0 +1,103 @@
+{
+  "image_name": "DSCF4722.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "door",
+      "confidence": 0.5195,
+      "bbox": [
+        799.4,
+        155.9,
+        1045.5,
+        795.5
+      ],
+      "centroid_2d": [
+        922.5,
+        475.7
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "table",
+      "confidence": 0.6061,
+      "bbox": [
+        1020.1,
+        894.6,
+        1470.6,
+        1064.1
+      ],
+      "centroid_2d": [
+        1245.4,
+        979.3
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_002",
+      "label": "lamp",
+      "confidence": 0.6476,
+      "bbox": [
+        1408.8,
+        398.8,
+        1537.9,
+        783.9
+      ],
+      "centroid_2d": [
+        1473.3,
+        591.4
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_003",
+      "label": "shelf",
+      "confidence": 0.5273,
+      "bbox": [
+        0.0,
+        68.7,
+        114.3,
+        657.3
+      ],
+      "centroid_2d": [
+        57.2,
+        363.0
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_004",
+      "label": "plant",
+      "confidence": 0.53,
+      "bbox": [
+        203.2,
+        698.7,
+        430.9,
+        1012.6
+      ],
+      "centroid_2d": [
+        317.0,
+        855.7
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_005",
+      "label": "sofa",
+      "confidence": 0.6031,
+      "bbox": [
+        1101.9,
+        647.6,
+        1600.0,
+        1063.0
+      ],
+      "centroid_2d": [
+        1351.0,
+        855.3
+      ],
+      "mask_rle": null
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Environments
+.venv/
+venv/
+
+# Build output
+dist/
+build/
+web/dist/
+
+# Node
+node_modules/
+web/node_modules/
+
+# Secrets
+.env
+
+# ── Data ────────────────────────────────────────────────────────────────────
+# Raw input images (large, personal)
+data/input/
+
+# Generated masks (large, reproducible)
+data/semantic_2d/masks/
+
+# COLMAP database (binary, large)
+data/poses/colmap_db/
+*.db
+
+# Large 3D assets — download/train locally
+data/output/scene.ply
+data/output/scene_compressed.ply
+*.ply
+
+# ── ML weights ───────────────────────────────────────────────────────────────
+weights/
+*.pt
+
+# ── Misc ─────────────────────────────────────────────────────────────────────
+*.crdownload
+scripts/images.zip
+scene.ply
+scene_compressed.ply
+.claude/
+
+# Claude Code
+.claude/settings.local.json
+web/node_modules/

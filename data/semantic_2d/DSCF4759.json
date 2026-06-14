@@ -1,0 +1,39 @@
+{
+  "image_name": "DSCF4759.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "window",
+      "confidence": 0.506,
+      "bbox": [
+        1317.9,
+        0.0,
+        1594.1,
+        220.9
+      ],
+      "centroid_2d": [
+        1456.0,
+        110.4
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "plant",
+      "confidence": 0.6441,
+      "bbox": [
+        1040.2,
+        218.8,
+        1395.4,
+        817.4
+      ],
+      "centroid_2d": [
+        1217.8,
+        518.1
+      ],
+      "mask_rle": null
+    }
+  ]
+}

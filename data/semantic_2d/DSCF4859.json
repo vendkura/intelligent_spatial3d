@@ -1,0 +1,23 @@
+{
+  "image_name": "DSCF4859.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "desk",
+      "confidence": 0.6195,
+      "bbox": [
+        0.0,
+        0.4,
+        277.1,
+        640.5
+      ],
+      "centroid_2d": [
+        138.6,
+        320.5
+      ],
+      "mask_rle": null
+    }
+  ]
+}

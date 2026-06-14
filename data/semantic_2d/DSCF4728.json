@@ -1,0 +1,71 @@
+{
+  "image_name": "DSCF4728.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "chair",
+      "confidence": 0.5062,
+      "bbox": [
+        638.8,
+        193.9,
+        854.6,
+        516.4
+      ],
+      "centroid_2d": [
+        746.7,
+        355.1
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "shelf",
+      "confidence": 0.613,
+      "bbox": [
+        246.5,
+        1.1,
+        483.1,
+        375.5
+      ],
+      "centroid_2d": [
+        364.8,
+        188.3
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_002",
+      "label": "plant",
+      "confidence": 0.5584,
+      "bbox": [
+        480.6,
+        177.0,
+        819.8,
+        407.3
+      ],
+      "centroid_2d": [
+        650.2,
+        292.1
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_003",
+      "label": "cabinet",
+      "confidence": 0.6077,
+      "bbox": [
+        246.5,
+        1.5,
+        482.2,
+        375.8
+      ],
+      "centroid_2d": [
+        364.3,
+        188.7
+      ],
+      "mask_rle": null
+    }
+  ]
+}

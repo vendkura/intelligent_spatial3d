@@ -1,0 +1,23 @@
+{
+  "image_name": "DSCF4729.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "door",
+      "confidence": 0.5105,
+      "bbox": [
+        1113.0,
+        0.2,
+        1398.7,
+        471.0
+      ],
+      "centroid_2d": [
+        1255.9,
+        235.6
+      ],
+      "mask_rle": null
+    }
+  ]
+}

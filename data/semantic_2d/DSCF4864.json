@@ -1,0 +1,39 @@
+{
+  "image_name": "DSCF4864.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "sofa",
+      "confidence": 0.8384,
+      "bbox": [
+        156.0,
+        261.3,
+        1346.0,
+        1064.7
+      ],
+      "centroid_2d": [
+        751.0,
+        663.0
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "sofa",
+      "confidence": 0.5342,
+      "bbox": [
+        1477.8,
+        278.4,
+        1600.0,
+        762.3
+      ],
+      "centroid_2d": [
+        1538.9,
+        520.3
+      ],
+      "mask_rle": null
+    }
+  ]
+}

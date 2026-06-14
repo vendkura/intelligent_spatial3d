@@ -1,0 +1,55 @@
+{
+  "image_name": "DSCF4946.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "shelf",
+      "confidence": 0.6279,
+      "bbox": [
+        1353.5,
+        544.9,
+        1588.7,
+        1055.6
+      ],
+      "centroid_2d": [
+        1471.1,
+        800.2
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "shelf",
+      "confidence": 0.5566,
+      "bbox": [
+        1062.8,
+        171.9,
+        1360.6,
+        1062.4
+      ],
+      "centroid_2d": [
+        1211.7,
+        617.2
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_002",
+      "label": "cabinet",
+      "confidence": 0.5722,
+      "bbox": [
+        1058.5,
+        166.9,
+        1362.1,
+        1061.2
+      ],
+      "centroid_2d": [
+        1210.3,
+        614.0
+      ],
+      "mask_rle": null
+    }
+  ]
+}

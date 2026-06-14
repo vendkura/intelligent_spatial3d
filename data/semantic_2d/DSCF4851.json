@@ -1,0 +1,71 @@
+{
+  "image_name": "DSCF4851.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "chair",
+      "confidence": 0.865,
+      "bbox": [
+        23.1,
+        67.2,
+        402.1,
+        503.7
+      ],
+      "centroid_2d": [
+        212.6,
+        285.5
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "chair",
+      "confidence": 0.6498,
+      "bbox": [
+        0.0,
+        276.4,
+        178.1,
+        688.3
+      ],
+      "centroid_2d": [
+        89.1,
+        482.4
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_002",
+      "label": "chair",
+      "confidence": 0.6134,
+      "bbox": [
+        911.2,
+        112.8,
+        1107.8,
+        357.1
+      ],
+      "centroid_2d": [
+        1009.5,
+        234.9
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_003",
+      "label": "plant",
+      "confidence": 0.79,
+      "bbox": [
+        890.3,
+        141.1,
+        1600.0,
+        1061.3
+      ],
+      "centroid_2d": [
+        1245.2,
+        601.2
+      ],
+      "mask_rle": null
+    }
+  ]
+}

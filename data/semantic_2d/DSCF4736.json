@@ -1,0 +1,55 @@
+{
+  "image_name": "DSCF4736.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "door",
+      "confidence": 0.5291,
+      "bbox": [
+        872.9,
+        1.8,
+        1232.4,
+        637.7
+      ],
+      "centroid_2d": [
+        1052.6,
+        319.8
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "table",
+      "confidence": 0.5475,
+      "bbox": [
+        880.3,
+        772.9,
+        1344.6,
+        1062.8
+      ],
+      "centroid_2d": [
+        1112.4,
+        917.9
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_002",
+      "label": "sofa",
+      "confidence": 0.7616,
+      "bbox": [
+        1067.3,
+        623.8,
+        1599.8,
+        1063.4
+      ],
+      "centroid_2d": [
+        1333.6,
+        843.6
+      ],
+      "mask_rle": null
+    }
+  ]
+}

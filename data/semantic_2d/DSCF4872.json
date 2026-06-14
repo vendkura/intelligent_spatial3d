@@ -1,0 +1,55 @@
+{
+  "image_name": "DSCF4872.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "chair",
+      "confidence": 0.6471,
+      "bbox": [
+        4.2,
+        224.3,
+        635.1,
+        892.2
+      ],
+      "centroid_2d": [
+        319.6,
+        558.2
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "floor",
+      "confidence": 0.5021,
+      "bbox": [
+        3.7,
+        572.3,
+        1549.2,
+        1064.3
+      ],
+      "centroid_2d": [
+        776.4,
+        818.3
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_002",
+      "label": "sofa",
+      "confidence": 0.51,
+      "bbox": [
+        4.3,
+        224.3,
+        635.7,
+        891.0
+      ],
+      "centroid_2d": [
+        320.0,
+        557.6
+      ],
+      "mask_rle": null
+    }
+  ]
+}

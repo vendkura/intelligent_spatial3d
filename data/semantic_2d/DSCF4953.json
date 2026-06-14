@@ -1,0 +1,23 @@
+{
+  "image_name": "DSCF4953.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "floor",
+      "confidence": 0.6414,
+      "bbox": [
+        0.0,
+        16.6,
+        1599.9,
+        1064.8
+      ],
+      "centroid_2d": [
+        799.9,
+        540.7
+      ],
+      "mask_rle": null
+    }
+  ]
+}

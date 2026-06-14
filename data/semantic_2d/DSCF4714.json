@@ -1,0 +1,39 @@
+{
+  "image_name": "DSCF4714.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "plant",
+      "confidence": 0.5312,
+      "bbox": [
+        165.3,
+        0.1,
+        413.0,
+        394.4
+      ],
+      "centroid_2d": [
+        289.2,
+        197.3
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "sofa",
+      "confidence": 0.758,
+      "bbox": [
+        1064.1,
+        4.3,
+        1600.0,
+        920.5
+      ],
+      "centroid_2d": [
+        1332.0,
+        462.4
+      ],
+      "mask_rle": null
+    }
+  ]
+}

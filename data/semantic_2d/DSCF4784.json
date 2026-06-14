@@ -1,0 +1,23 @@
+{
+  "image_name": "DSCF4784.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "plant",
+      "confidence": 0.5101,
+      "bbox": [
+        998.1,
+        0.0,
+        1257.4,
+        361.9
+      ],
+      "centroid_2d": [
+        1127.8,
+        181.0
+      ],
+      "mask_rle": null
+    }
+  ]
+}

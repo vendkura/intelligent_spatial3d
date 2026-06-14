@@ -1,0 +1,71 @@
+{
+  "image_name": "DSCF4743.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "table",
+      "confidence": 0.5633,
+      "bbox": [
+        957.1,
+        358.3,
+        1454.9,
+        849.4
+      ],
+      "centroid_2d": [
+        1206.0,
+        603.8
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "desk",
+      "confidence": 0.5214,
+      "bbox": [
+        464.7,
+        0.0,
+        942.6,
+        269.9
+      ],
+      "centroid_2d": [
+        703.6,
+        134.9
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_002",
+      "label": "plant",
+      "confidence": 0.5006,
+      "bbox": [
+        258.6,
+        56.7,
+        499.8,
+        469.0
+      ],
+      "centroid_2d": [
+        379.2,
+        262.9
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_003",
+      "label": "sofa",
+      "confidence": 0.7522,
+      "bbox": [
+        1103.1,
+        188.7,
+        1600.0,
+        1062.3
+      ],
+      "centroid_2d": [
+        1351.5,
+        625.5
+      ],
+      "mask_rle": null
+    }
+  ]
+}

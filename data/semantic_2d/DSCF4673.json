@@ -1,0 +1,23 @@
+{
+  "image_name": "DSCF4673.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "chair",
+      "confidence": 0.8565,
+      "bbox": [
+        561.4,
+        0.3,
+        934.8,
+        391.3
+      ],
+      "centroid_2d": [
+        748.1,
+        195.8
+      ],
+      "mask_rle": null
+    }
+  ]
+}

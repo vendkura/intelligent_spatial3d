@@ -1,0 +1,55 @@
+{
+  "image_name": "DSCF4945.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "shelf",
+      "confidence": 0.5196,
+      "bbox": [
+        1088.6,
+        41.4,
+        1404.2,
+        955.5
+      ],
+      "centroid_2d": [
+        1246.4,
+        498.4
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "plant",
+      "confidence": 0.6741,
+      "bbox": [
+        1335.6,
+        790.3,
+        1599.9,
+        1061.1
+      ],
+      "centroid_2d": [
+        1467.7,
+        925.7
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_002",
+      "label": "cabinet",
+      "confidence": 0.5275,
+      "bbox": [
+        1084.3,
+        43.4,
+        1404.1,
+        953.5
+      ],
+      "centroid_2d": [
+        1244.2,
+        498.4
+      ],
+      "mask_rle": null
+    }
+  ]
+}

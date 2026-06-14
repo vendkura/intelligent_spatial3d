@@ -1,0 +1,71 @@
+{
+  "image_name": "DSCF4947.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "shelf",
+      "confidence": 0.5852,
+      "bbox": [
+        1143.6,
+        215.5,
+        1457.3,
+        1065.8
+      ],
+      "centroid_2d": [
+        1300.5,
+        640.7
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "shelf",
+      "confidence": 0.5691,
+      "bbox": [
+        1446.9,
+        589.6,
+        1600.0,
+        1061.2
+      ],
+      "centroid_2d": [
+        1523.4,
+        825.4
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_002",
+      "label": "cabinet",
+      "confidence": 0.5908,
+      "bbox": [
+        1144.1,
+        217.7,
+        1457.3,
+        1064.4
+      ],
+      "centroid_2d": [
+        1300.7,
+        641.1
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_003",
+      "label": "cabinet",
+      "confidence": 0.5857,
+      "bbox": [
+        0.0,
+        2.4,
+        286.7,
+        1063.9
+      ],
+      "centroid_2d": [
+        143.4,
+        533.1
+      ],
+      "mask_rle": null
+    }
+  ]
+}

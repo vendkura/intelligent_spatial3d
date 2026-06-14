@@ -1,0 +1,23 @@
+{
+  "image_name": "DSCF4934.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "monitor",
+      "confidence": 0.5647,
+      "bbox": [
+        1250.5,
+        73.3,
+        1599.8,
+        821.1
+      ],
+      "centroid_2d": [
+        1425.1,
+        447.2
+      ],
+      "mask_rle": null
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "image_name": "DSCF4948.JPG",
+  "width": 1600,
+  "height": 1066,
+  "detections": [
+    {
+      "id": "det_000",
+      "label": "shelf",
+      "confidence": 0.5831,
+      "bbox": [
+        1255.0,
+        34.9,
+        1571.4,
+        950.6
+      ],
+      "centroid_2d": [
+        1413.2,
+        492.8
+      ],
+      "mask_rle": null
+    },
+    {
+      "id": "det_001",
+      "label": "cabinet",
+      "confidence": 0.5777,
+      "bbox": [
+        1252.1,
+        35.4,
+        1570.5,
+        954.0
+      ],
+      "centroid_2d": [
+        1411.3,
+        494.7
+      ],
+      "mask_rle": null
+    }
+  ]
+}
