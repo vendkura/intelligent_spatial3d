@@ -6,6 +6,15 @@ Convert a set of photographs into a queryable 3D scene. Point a camera around a 
 
 ![SpatialDemo screenshot](docs/screenshot.png)
 
+## Data and credits
+
+The room in the demo is the `room` scene from the Mip-NeRF 360 dataset (Barron et al., Google Research). The photos are not mine and they are not in this repo. To run the demo on the same scene, download the dataset and copy the `room` photos into `data/input/room/`. Check the dataset's terms before you reuse it.
+
+- **Dataset:** Mip-NeRF 360, scene `room` (311 photos). Download: https://storage.googleapis.com/gresearch/refraw360/360_v2.zip
+- **Paper:** Barron, Mildenhall, Verbin, Srinivasan and Hedman, "Mip-NeRF 360: Unbounded Anti-Aliased Neural Radiance Fields", CVPR 2022. https://arxiv.org/abs/2111.12077
+- **Gaussian Splat training:** [graphdeco-inria/gaussian-splatting](https://github.com/graphdeco-inria/gaussian-splatting) (Kerbl et al., 2023)
+- **This repo:** the pipeline, the API, the web viewer and the natural-language queries are mine (Giovanni Bazie).
+
 ## How it works
 
 ```
@@ -106,7 +115,7 @@ web/                # React frontend
 scripts/
   train_splat_colab.ipynb   # Colab training notebook
 data/
-  input/room/       # Your photos (not committed)
+  input/room/       # Mip-NeRF 360 'room' photos (not committed)
   poses/            # COLMAP output + cameras.json
   semantic_2d/      # Per-image detections
   output/           # spatial_index.json, scene.ply (not committed)

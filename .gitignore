@@ -21,7 +21,7 @@ web/node_modules/
 .env
 
 # ── Data ────────────────────────────────────────────────────────────────────
-# Raw input images (large, personal)
+# Raw input images (large, third-party dataset, not redistributed)
 data/input/
 
 # Generated masks (large, reproducible)
